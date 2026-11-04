@@ -1,5 +1,7 @@
 # ChargeHub Berlin
 
+![tests](https://github.com/1371aliahmadi/ChargeHub_Berlin/actions/workflows/tests.yml/badge.svg)
+
 ChargeHub Berlin is an interactive platform designed to streamline the EV charging experience for Berliners. It focuses on two core functions: finding available infrastructure and reporting maintenance needs. Users can search for charging stations by postal code using a real-time filter that displays only currently available plugs, while also actively contributing to the network by reporting malfunctions to improve local charging reliability.
 
 ![Use Case Diagram](docs/diagrams/UseCase_EventStorming_BoundedContext.png)
@@ -139,3 +141,15 @@ coverage report -m
 ```bash
 streamlit run main.py
 ```
+## Team
+
+Built as a team project (Team 2) for the Advanced Software Engineering module at BHT Berlin, winter semester 2025/26.
+
+- Ramez Chreide
+- Volkan Korunan
+- Jawad Ahmed
+- Ali Ahmadi
+
+Original team repository: [RamezCh/ChargeHub_Berlin](https://github.com/RamezCh/ChargeHub_Berlin). This is my copy for my portfolio.
+
+We didn't split the project into parts: the whole team worked on it together, so every member, me included, worked on and can explain the full codebase (domain model, both bounded contexts, tests and UI).
