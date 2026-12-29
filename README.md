@@ -26,6 +26,9 @@ Despite the growing number of charging stations in Berlin, electric vehicle (EV)
 - Filter for **Currently Available Plugs** (Real-time status).
 - Visualize search results on a map or list.
 
+**Screenshot:**
+![Find a charging station](docs/ui/discovery.png)
+
 **Domain Event Flow:**
 ![Discovery Domain Event Flow](docs/diagrams/charging_station_search/SearchStation_Domain_Event_Flow.drawio.png)
 
@@ -37,6 +40,9 @@ Despite the growing number of charging stations in Berlin, electric vehicle (EV)
 - Users report malfunctions for specific stations.
 - **Threshold Logic**: When a station receives 5 reports, it is automatically marked as **UNAVAILABLE**.
 - Admins can review reports and restore station status.
+
+**Screenshot:**
+![Admin dashboard with a pending malfunction report](docs/ui/malfunction.png)
 
 **Domain Event Flow:**
 ![Malfunction Domain Event Flow](docs/diagrams/malfunction_report/MalfunctionReport_Domain_Event_Flow.drawio.png)
